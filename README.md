@@ -28,9 +28,9 @@
 
 ## 💻 Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,react,html,css,php,js,mongodb,express,nodejs,linux" />
+  <img src="https://skillicons.dev/icons?i=java,spring,aws,docker,react,vite,postman,jenkins,git,github,html,css,js" />
   <br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,firebase,mysql,kali,replit" />
+  <img src="https://skillicons.dev/icons?i=php,mongodb,express,nodejs,linux,vscode,figma,firebase,mysql,kali,python,maven" />
   <br>
 </p>
 
